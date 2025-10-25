@@ -1,4 +1,3 @@
-
 ## Overview
 
 WorkX is a decentralized labor marketplace built on the Stacks blockchain using Clarity smart contracts. It enables fair wage negotiations between employers and workers through transparent, immutable smart contract agreements.
